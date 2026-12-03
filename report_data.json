@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796221210,
+  "timestamp": 1796323140,
   "submissions": [
     {
       "username": "SenHou2023",
@@ -97,15 +97,6 @@
       "titleSlug": "count-elements-with-at-least-k-greater-values",
       "difficulty": "Medium",
       "timestamp": "1765071471",
-      "domain": "com",
-      "isToday": false
-    },
-    {
-      "username": "yipian01",
-      "title": "Edit Distance",
-      "titleSlug": "edit-distance",
-      "difficulty": "Medium",
-      "timestamp": "1764720760",
       "domain": "com",
       "isToday": false
     }
