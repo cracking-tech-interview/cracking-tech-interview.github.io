@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796627103,
+  "timestamp": 1796708019,
   "submissions": [
     {
       "username": "SenHou2023",
@@ -88,15 +88,6 @@
       "titleSlug": "longest-consecutive-sequence",
       "difficulty": "Medium",
       "timestamp": "1793854133",
-      "domain": "com",
-      "isToday": false
-    },
-    {
-      "username": "woodyiiiiiii",
-      "title": "Count Elements With at Least K Greater Values",
-      "titleSlug": "count-elements-with-at-least-k-greater-values",
-      "difficulty": "Medium",
-      "timestamp": "1765071471",
       "domain": "com",
       "isToday": false
     }
